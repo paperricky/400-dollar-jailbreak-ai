@@ -1,1 +1,1 @@
-# 400-dollar-jailbreak-ai-thing
+# 400-dollar jailbreak ai thing
